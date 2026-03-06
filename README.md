@@ -2,7 +2,7 @@
 **🎓 Alternant en Systèmes, Réseaux & Sécurité Informatique**
 **📚 Étudiant en 2ᵉ année à l’ETNA – École des Technologies Numériques Avancées (Ivry-sur-Seine)**
 **💼 Disponible en alternance (3 semaines entreprise + 1 vendredi/mois en présentiel)**
-**🌐 Formation à 99% en e-learning → autonomie + flexibilité**
+**🌐 Formation à 33 heures d'e-learning → autonomie + flexibilité**
 
 **🧰 Compétences Techniques**
 **🖥️ Administration Systèmes**
@@ -106,6 +106,6 @@ Automatisation & scripting
 **📧 Email** : adamdiawara61@gmail.com
 
 **📍 Localisation :** Ivry-sur-Seine (école) — Mobilité 94
-**📅 Alternance :** 3 semaines entreprise + 1 vendredi/mois en présentiel
+**📅 Alternance :** 3 semaines en entreprise + 1 vendredi/mois en présentiel
 
 **Merci d’avoir visité mon profil GitHub ! 🚀**
