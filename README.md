@@ -1,8 +1,8 @@
 **👋 Bonjour, moi c’est Adama Diawara**
-**🎓 Alternant en Systèmes, Réseaux & Sécurité Informatique**
-**📚 Étudiant en 2ᵉ année à l’ETNA – École des Technologies Numériques Avancées (Ivry-sur-Seine)**
+**🎓 Etudiant en Systèmes, Réseaux & Sécurité Informatique**
+**📚 En 2ᵉ année à l’ETNA – École des Technologies Numériques Avancées (Ivry-sur-Seine)**
 **💼 Disponible en alternance (3 semaines entreprise + 1 vendredi/mois en présentiel)**
-**🌐 Formation à 33 heures d'e-learning → autonomie + flexibilité**
+**🌐 Formation  33 heures d'e-learning → autonomie + flexibilité**
 
 **🧰 Compétences Techniques**
 **🖥️ Administration Systèmes**
@@ -96,14 +96,15 @@ Sécurité informatique (SI, durcissement, analyse)
 
 Automatisation & scripting
 
-**Je vise des rôles tels que :**
+**Je vise des des postes tels que :**
 
 ➡️ Administrateur Systèmes & Réseaux
-➡️ Technicien Cybersécurité / Support IT
+➡️ Ingénieur en  Cybersécurité / Support IT
 
 **📫 Contact**
 
-**📧 Email** : adamdiawara61@gmail.com
+**📧 Email** : diawar_b@etna-alternance.net
+
 
 **📍 Localisation :** Ivry-sur-Seine (école) — Mobilité 94
 **📅 Alternance :** 3 semaines en entreprise + 1 vendredi/mois en présentiel
