@@ -5,7 +5,7 @@
 **🌐 Formation  33 heures d'e-learning → autonomie + flexibilité**
 
 **🧰 Compétences Techniques**
-**🖥️ Administration Systèmes**
+**🖥️ Administration Système et support **
 
 Installation & configuration de serveurs Linux (Ubuntu)
 
@@ -23,9 +23,9 @@ Analyse réseau avec Wireshark
 
 Dépannage réseaux virtuels (VMware / Hyper-V)
 
-Notions de sécurité : pare-feu, segmentation, durcissement
+Notions de sécurité : pare-feu,durcissement
 
-**🔒 Cybersécurité**
+**Cybersécurité**
 
 Durcissement Linux (SSH, permissions, audit)
 
@@ -35,7 +35,7 @@ Détection d’événements suspects (N1)
 
 Conformité aux bonnes pratiques de sécurité
 
-**⚙️ Scripting & Automatisation**
+**Scripting & Automatisation**
 
 **Bash :** gestion utilisateurs, groupes & droits
 
@@ -43,7 +43,7 @@ Conformité aux bonnes pratiques de sécurité
 
 Automatisation de tâches systèmes & réseau
 
-**🧪 Virtualisation**
+** Virtualisation**
 
 Utilisation de VMware et Hyper-V
 
