@@ -5,7 +5,7 @@
 **🌐 Formation  33 heures d'e-learning → autonomie + flexibilité**
 
 **🧰 Compétences Techniques**
-**🖥️ Administration Système et support **
+**🖥️ Administration Système et support**
 
 Installation & configuration de serveurs Linux (Ubuntu)
 
